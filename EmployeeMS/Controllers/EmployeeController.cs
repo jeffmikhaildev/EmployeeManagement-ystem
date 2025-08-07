@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using EmployeeMS.ViewModels;
+using Microsoft.AspNetCore.Mvc;
 
 namespace EmployeeMS.Controllers
 {
@@ -10,6 +11,12 @@ namespace EmployeeMS.Controllers
         }
 
         public IActionResult Add()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Add(EmployeeViewModel model)
         {
             return View();
         }

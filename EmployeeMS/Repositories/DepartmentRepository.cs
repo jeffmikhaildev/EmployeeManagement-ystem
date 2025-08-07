@@ -45,7 +45,7 @@ namespace EmployeeMS.Repositories
 
             if (existingDepartment != null)
             {
-                existingDepartment.DepartmentName = department.DepartmentName;
+                existingDepartment.Name = department.Name;
                
 
                 // Update the record in the database
